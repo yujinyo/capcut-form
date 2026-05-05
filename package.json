@@ -1,0 +1,18 @@
+{
+  "name": "capcut-form-server",
+  "version": "1.0.0",
+  "description": "CapCut表单数据收集系统 - 后端服务",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node src/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "sqlite3": "^5.1.7"
+  },
+  "engines": {
+    "node": "18.x"
+  }
+}
